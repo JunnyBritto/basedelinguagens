@@ -1,0 +1,56 @@
+[
+{
+    "nome": "Javascript",
+    "descricao": "O JS é a linguagem da Web",
+    "ano":1995,
+    "link": "https://developer.mozilla.org/pt-BR/docs/Web/JavaScript"
+},
+{
+    "nome": "Python",
+    "descricao": "A linguagem de programação Python",
+    "ano":1991,
+    "link": "https://www.python.org/"
+},
+{
+    "nome": "Java",
+    "descricao": "A linguagem de programação Java",
+    "ano":1995,
+    "link": "https://www.java.com/pt-BR/"
+},
+{
+    "nome": "C#",
+    "descricao": "Uma linguagem de programação moderna e orientada a objetos.",
+    "ano": 2000,
+    "link": "https://docs.microsoft.com/pt-br/dotnet/csharp/"
+},
+{
+    "nome": "PHP",
+    "descricao": "Linguagem de script open-source de uso geral, muito utilizada para desenvolvimento web.",
+    "ano": 1995,
+    "link": "https://www.php.net/"
+},
+{
+    "nome": "TypeScript",
+    "descricao": "Um superconjunto de JavaScript que adiciona tipagem estática.",
+    "ano": 2012,
+    "link": "https://www.typescriptlang.org/"
+},
+{
+    "nome": "Go",
+    "descricao": "Linguagem de programação de código aberto do Google para construir software simples e eficiente.",
+    "ano": 2009,
+    "link": "https://go.dev/"
+},
+{
+    "nome": "Ruby",
+    "descricao": "Uma linguagem de programação dinâmica, de código aberto, com foco na simplicidade e produtividade.",
+    "ano": 1995,
+    "link": "https://www.ruby-lang.org/pt/"
+},
+{
+    "nome": "Swift",
+    "descricao": "Uma linguagem de programação poderosa e intuitiva para o ecossistema Apple.",
+    "ano": 2014,
+    "link": "https://developer.apple.com/swift/"
+}
+]
